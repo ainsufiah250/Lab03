@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MyCalculator</title>
+</head>
+<body style="background-color:powderblue;"
+
+  <!--1. this is for the header section -->
+   <div style="text-align: center; margin-bottom: 30px;">
+        <h1 style="color: rgb(12, 12, 238);">My Website <span style="font-size: 18px; color: rgb(11, 148, 57);">- Connecting You Better</span></h1>
+    </div>
+
+
+    <!-- 2. this is where email, date, satisfaction are. this is the content section-->
+    <div>
+        <h2 style="color: rgb(139, 10, 179);">Contact Form</h2>
+        <form>
+           <label for="name">Name:</label>
+           <input type="name" id="name" name="name" required><br><br>
+
+           <label for="number">Number:</label>
+           <input type="number" id="number" name="number" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="date">Preferred Contact Date:</label>
+            <input type="date" id="date" name="date" required><br><br>
+
+            <label for="satisfaction">Satisfaction Level:</label>
+            <input type="range" id="satisfaction" name="satisfaction" min="0" max="10"><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <!-- INLINE CALCULATOR -->
+        <div>
+            <h2 style="color: rgb(12, 12, 238);">Inline Calculator</h2>
+            <label>Number 1: </label>
+            <input type="number" id="num1" value="0">
+            <label>Number 2: </label>
+            <input type="number" id="num2" value="0">
+            <br><br>
+            <output id="result">0</output>
+
+            <script>
+                const num1 = document.getElementById("num1");
+                const num2 = document.getElementById("num2");
+                const result = document.getElementById("result");
+
+                function updateSum() {
+                    result.value = Number(num1.value) + Number(num2.value);
+                }
+
+                num1.addEventListener("input", updateSum);
+                num2.addEventListener("input", updateSum);
+            </script>
+        </div>
+    </div>
+
+    <!-- 3. FOOTER SECTION -->
+    <div style="background-color:gray;">
+        <h3>Contact Information</h3>
+        <p>Email us at: s76105@ocean.umt.edu.my</p>
+        <p>&copy; 2025 MyCalculator. All rights reserved.</p>
+    </div>
+
+</body>
+</html>
